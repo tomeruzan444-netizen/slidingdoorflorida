@@ -228,7 +228,7 @@ export default function Home() {
           </div>
           <JosephSays>
             <p>
-              I&apos;m always honest with customers about whether a repair makes financial sense. I don&apos;t believe in recommending a repair just to get a job.
+              I&apos;ll tell you straight whether a repair is worth the money. I&apos;m not going to sell you a repair just to get the job.
             </p>
           </JosephSays>
         </div>

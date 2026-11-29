@@ -17,8 +17,9 @@ function Avatar({ size = "h-11 w-11 text-base" }: { size?: string }) {
 }
 
 /**
- * Joseph's own words, from the owner interview (briefs/site-pages-facts.md, section E).
- * Quote only what Joseph actually said. Trim, never reword.
+ * Joseph's words, from the owner interview (briefs/site-pages-facts.md, section E).
+ * Edited into plain spoken English on 2026-11-29 (owner's request): same claims, no new facts.
+ * Never add a claim, number or story Joseph didn't give.
  */
 export function JosephSays({ children }: { children: React.ReactNode }) {
   return (

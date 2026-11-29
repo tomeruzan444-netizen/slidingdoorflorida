@@ -89,7 +89,7 @@ Still missing from the owner: domain, license type and number, insurance wording
 
 ## E. Owner interview: Joseph Davis (2026-11-26)
 
-Joseph's own answers, supplied by the owner. Quotes on the site are taken from this text verbatim (trimmed, never reworded) through the `<JosephSays>` component. Paraphrases stay within what is said here.
+Joseph's own answers, supplied by the owner. On 2026-11-29, at the owner's request, the `<JosephSays>` quotes were edited from this text into plain spoken English so they don't read like a written questionnaire. Every quote keeps the claims made here and adds none. Paraphrases also stay within what is said here.
 
 Notes for editors:
 - Answer 2 names Naples, which is outside the service area. Naples isn't quoted on the site.
