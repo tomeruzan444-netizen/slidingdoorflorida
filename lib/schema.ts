@@ -29,7 +29,7 @@ export function areaServed(): Json[] {
   return [{ "@type": "State", name: "Florida" }, ...named];
 }
 
-const founder = () => (real(business.founderName) ? { "@type": "Person", name: business.founderName } : undefined);
+const founder = () => (real(business.founderName) ? { "@type": "Person", name: business.founderName, sameAs: [business.founderLinkedIn] } : undefined);
 
 const sameAs = () => [real(business.gbpUrl), ...business.socialUrls].filter(Boolean) as string[];
 

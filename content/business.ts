@@ -45,6 +45,8 @@ export const business = {
   insurance: "{{INSURANCE}}",
   yearsInBusiness: "15",
   founderName: "Joseph Davis",
+  /** Joseph's personal profile (owner-supplied, 2026-12-03). Feeds the footer and the founder Person in schema, not the company sameAs. */
+  founderLinkedIn: "https://www.linkedin.com/in/joseph-davis-079b71453/",
   /** Owner-approved one-line description (used in llms.txt and the about page). */
   about:
     "Davis Sliding Door Repair is a sliding door repair and installation company founded by Joseph Davis, with 15 years of experience in sliding door services. A team of 10 technicians works in crews across Florida.",
