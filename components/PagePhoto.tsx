@@ -7,6 +7,9 @@ import lockKeeper from "@/public/images/sliding-door-lock-keeper-adjustment.jpg"
 import lockRepair from "@/public/images/sliding-door-lock-repair.jpg";
 import rollerAdjust from "@/public/images/sliding-door-roller-adjustment.jpg";
 import waterfront from "@/public/images/sliding-door-repair-florida.jpg";
+import olderSlider from "@/public/images/older-aluminum-slider-service.jpg";
+import multiPanelService from "@/public/images/multi-panel-sliding-door-service.jpg";
+import multiPanelInstall from "@/public/images/multi-panel-sliding-door-installation-canal.jpg";
 
 /**
  * In-article photos. Each one sits in the section it illustrates; the caption adds the practical point.
@@ -53,6 +56,22 @@ const PHOTOS: Record<string, { src: StaticImageData; alt: string; caption: strin
     src: patioLift,
     alt: "Lifting a sliding glass door panel in its frame, with a pool and a stepladder outside",
     caption: "Reaching the rollers on most sliders means lifting the panel out of the frame. On a heavy door that takes two people.",
+  },
+  // Owner-supplied job photos (2026-12-05). Captions describe only what's in the frame: no city or story was given.
+  "older-slider": {
+    src: olderSlider,
+    alt: "Technician kneeling on a wooden deck, working with a power driver at the bottom corner of an older aluminum sliding glass door with a brass handle",
+    caption: "An older aluminum slider with its original brass handle. On a door like this, finding the right part is often more work than fitting it.",
+  },
+  "multi-panel-service": {
+    src: multiPanelService,
+    alt: "Black-framed multi-panel sliding glass door on a patio, with a stepladder, a tool bag and a can of lubricant set out in front of it",
+    caption: "Set up to work on a multi-panel slider. Each moving panel rides on its own rollers, so each one gets checked and leveled on its own.",
+  },
+  "multi-panel-install": {
+    src: multiPanelInstall,
+    alt: "Newly installed white multi-panel sliding glass door in an opened wall with the framing still exposed, looking out at a canal and docks",
+    caption: "A new multi-panel slider set into the opened wall of a canal-front home. The trim and drywall go back once the door is set and sealed.",
   },
 };
 
