@@ -25,8 +25,21 @@ CITIES = {
     "deerfield-beach": ("Deerfield Beach", "Broward County"),
     "boca-raton": ("Boca Raton", "Palm Beach County"),
     "west-palm-beach": ("West Palm Beach", "Palm Beach County"),
+    "miami-beach": ("Miami Beach", "Miami-Dade County"),
+    "north-miami": ("North Miami", "Miami-Dade County"),
+    "doral": ("Doral", "Miami-Dade County"),
+    "homestead": ("Homestead", "Miami-Dade County"),
+    "weston": ("Weston", "Broward County"),
+    "lauderhill": ("Lauderhill", "Broward County"),
+    "tamarac": ("Tamarac", "Broward County"),
+    "wellington": ("Wellington", "Palm Beach County"),
+    "jupiter": ("Jupiter", "Palm Beach County"),
+    "boynton-beach": ("Boynton Beach", "Palm Beach County"),
+    "delray-beach": ("Delray Beach", "Palm Beach County"),
 }
-UPDATED = "2026-11-26"
+# Date written into newly registered entries. Run the script only for the cities you
+# changed: re-running it for an older city overwrites its registry FAQs with the meta file's.
+UPDATED = "2026-12-22"
 
 
 def ts_str(v: str) -> str:

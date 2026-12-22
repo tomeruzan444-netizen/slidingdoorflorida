@@ -71,7 +71,15 @@ export const business = {
   serviceAreas: [
     {
       county: "Miami-Dade County",
-      cities: [{ name: "Miami", page: "sliding-glass-door-repair-miami" }, { name: "Hialeah", page: "sliding-glass-door-repair-hialeah" }, { name: "Miami Gardens", page: "sliding-glass-door-repair-miami-gardens" }],
+      cities: [
+        { name: "Miami", page: "sliding-glass-door-repair-miami" },
+        { name: "Hialeah", page: "sliding-glass-door-repair-hialeah" },
+        { name: "Miami Gardens", page: "sliding-glass-door-repair-miami-gardens" },
+        { name: "Miami Beach", page: "sliding-glass-door-repair-miami-beach" },
+        { name: "North Miami", page: "sliding-glass-door-repair-north-miami" },
+        { name: "Doral", page: "sliding-glass-door-repair-doral" },
+        { name: "Homestead", page: "sliding-glass-door-repair-homestead" },
+      ],
     },
     {
       county: "Broward County",
@@ -86,11 +94,21 @@ export const business = {
         { name: "Plantation", page: "sliding-glass-door-repair-plantation" },
         { name: "Sunrise", page: "sliding-glass-door-repair-sunrise" },
         { name: "Deerfield Beach", page: "sliding-glass-door-repair-deerfield-beach" },
+        { name: "Weston", page: "sliding-glass-door-repair-weston" },
+        { name: "Lauderhill", page: "sliding-glass-door-repair-lauderhill" },
+        { name: "Tamarac", page: "sliding-glass-door-repair-tamarac" },
       ],
     },
     {
       county: "Palm Beach County",
-      cities: [{ name: "West Palm Beach", page: "sliding-glass-door-repair-west-palm-beach" }, { name: "Boca Raton", page: "sliding-glass-door-repair-boca-raton" }],
+      cities: [
+        { name: "West Palm Beach", page: "sliding-glass-door-repair-west-palm-beach" },
+        { name: "Boca Raton", page: "sliding-glass-door-repair-boca-raton" },
+        { name: "Boynton Beach", page: "sliding-glass-door-repair-boynton-beach" },
+        { name: "Delray Beach", page: "sliding-glass-door-repair-delray-beach" },
+        { name: "Wellington", page: "sliding-glass-door-repair-wellington" },
+        { name: "Jupiter", page: "sliding-glass-door-repair-jupiter" },
+      ],
     },
   ] as ServiceCounty[],
 

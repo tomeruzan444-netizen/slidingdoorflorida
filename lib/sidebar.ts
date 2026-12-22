@@ -3,8 +3,10 @@ import { pageBySlug } from "../content/pages";
 
 /** Geographic order, south to north. Neighbors in this list are neighbors on the map. */
 export const CITY_RING = [
-  "miami", "hialeah", "miami-gardens", "miramar", "pembroke-pines", "hollywood", "fort-lauderdale", "davie",
-  "plantation", "sunrise", "coral-springs", "pompano-beach", "deerfield-beach", "boca-raton", "west-palm-beach",
+  "homestead", "miami", "miami-beach", "north-miami", "miami-gardens", "hialeah", "doral", "miramar",
+  "pembroke-pines", "hollywood", "fort-lauderdale", "davie", "weston", "plantation", "sunrise", "lauderhill",
+  "tamarac", "coral-springs", "pompano-beach", "deerfield-beach", "boca-raton", "delray-beach", "boynton-beach",
+  "wellington", "west-palm-beach", "jupiter",
 ].map((c) => `sliding-glass-door-repair-${c}`);
 
 function cityRelated(slug: string): RelatedLink[] {
