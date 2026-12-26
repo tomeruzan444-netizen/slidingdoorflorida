@@ -99,6 +99,40 @@ function Unsure() {
   );
 }
 
+function Impact() {
+  return (
+    <>
+      <rect x="40" y="12" width="80" height="66" rx="3" {...s} />
+      <rect x="47" y="19" width="66" height="52" {...s} {...glass} />
+      <path d="M60 40l14 8 10-14M74 48l-6 14M84 34l10 12" {...accent} />
+      <circle cx="58" cy="80" r="6" {...s} />
+      <circle cx="102" cy="80" r="6" {...s} />
+      <path d="M20 88h120" {...rail} />
+    </>
+  );
+}
+function GlassPane() {
+  return (
+    <>
+      <rect x="36" y="12" width="88" height="72" rx="3" {...s} />
+      <rect x="46" y="22" width="68" height="52" {...accent} {...glass} />
+      <path d="M58 64l20-30M74 66l20-30" {...rail} />
+      <path d="M104 30v-8h8" {...s} />
+    </>
+  );
+}
+function SlidingWindow() {
+  return (
+    <>
+      <rect x="22" y="22" width="116" height="56" rx="2" {...s} />
+      <rect x="30" y="29" width="52" height="42" {...s} {...glass} />
+      <rect x="78" y="29" width="52" height="42" {...accent} {...glass} />
+      <path d="M92 50h-16M80 46l-4 4 4 4" {...accent} />
+      <path d="M22 86h116" {...rail} />
+    </>
+  );
+}
+
 const ART: Record<string, () => React.JSX.Element> = {
   "sliding-door-roller-replacement": Roller,
   "sliding-door-track-repair": Track,
@@ -107,6 +141,9 @@ const ART: Record<string, () => React.JSX.Element> = {
   "sliding-closet-door-repair": Closet,
   "sliding-glass-door-replacement": Replacement,
   "patio-door-repair": Patio,
+  "impact-sliding-glass-door-repair": Impact,
+  "sliding-glass-door-glass-replacement": GlassPane,
+  "sliding-window-repair": SlidingWindow,
   unsure: Unsure,
 };
 

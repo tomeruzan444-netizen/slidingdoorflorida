@@ -117,6 +117,46 @@ export const services: Service[] = [
       { slug: "", reason: "Sliding glass door repair for the door to your lanai" },
     ],
   },
+  {
+    slug: "sliding-glass-door-glass-replacement",
+    title: "Sliding glass door glass replacement",
+    shortTitle: "Glass replacement",
+    serviceType: "Sliding glass door glass replacement",
+    menuBlurb: "Cracked or fogged panes replaced, frame kept",
+    topics: ["glass", "impact", "replacement"],
+    related: [
+      { slug: "impact-sliding-glass-door-repair", reason: "Impact door repair, when the cracked pane is laminated" },
+      { slug: "sliding-door-roller-replacement", reason: "New rollers while the panel is already out" },
+      { slug: "sliding-glass-door-replacement", reason: "A new door, when the frame is past saving" },
+    ],
+  },
+  {
+    slug: "impact-sliding-glass-door-repair",
+    title: "Impact sliding glass door repair",
+    shortTitle: "Impact doors",
+    serviceType: "Impact sliding glass door repair",
+    menuBlurb: "Heavy hurricane doors that drag or won't latch",
+    topics: ["impact", "rollers", "glass", "movement"],
+    related: [
+      { slug: "sliding-door-roller-replacement", reason: "Roller replacement, matched to the panel's weight" },
+      { slug: "sliding-glass-door-glass-replacement", reason: "Glass replacement for a cracked or cloudy impact pane" },
+      { slug: "sliding-door-track-repair", reason: "Track repair before and after storm season" },
+      { slug: "sliding-glass-door-replacement", reason: "Replacement, when the impact door itself is done" },
+    ],
+  },
+  {
+    slug: "sliding-window-repair",
+    title: "Sliding window repair",
+    shortTitle: "Sliding windows",
+    serviceType: "Sliding window repair",
+    menuBlurb: "Windows that stick, rattle, leak or won't lock",
+    topics: ["windows", "rollers", "track", "hardware"],
+    related: [
+      { slug: "sliding-door-track-repair", reason: "Track and weep hole repair, the same idea on a door" },
+      { slug: "sliding-screen-door-repair", reason: "Screen repair and mesh choices for Florida bugs" },
+      { slug: "sliding-glass-door-glass-replacement", reason: "Glass replacement for a fogged or cracked pane" },
+    ],
+  },
 ];
 
 export const serviceBySlug = (slug: string) => services.find((s) => s.slug === slug);

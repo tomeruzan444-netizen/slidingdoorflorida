@@ -947,6 +947,120 @@
         "q": "How do I know if my Delray Beach slider has double-pane glass?",
         "a": "Look at the edge of the glass where it meets the frame. Double-pane glass shows two sheets with a spacer band between them along the edge. A single sheet with no band is single-pane, which can't fog between panes, so any haze on it is on the surface."
       }
+    ],
+    "sliding-glass-door-glass-replacement": [
+      {
+        "q": "Is it possible to swap only the pane and keep my existing panel frame?",
+        "a": "Yes, as long as the panel frame is sound. On many doors the glass comes out of the panel on its own. On others the panel is assembled around the glass, so it comes apart at the corners or is replaced as one piece. The frame in your wall stays either way."
+      },
+      {
+        "q": "Why can't a cracked tempered pane be cut down to fit?",
+        "a": "Tempered glass is heat-treated after it's cut. Any cutting, drilling or grinding afterward makes it shatter. That's why the replacement is ordered to the exact size of the old glass and why we measure the glass itself, not the panel, before ordering."
+      },
+      {
+        "q": "Does the new glass have to be safety glass?",
+        "a": "Yes. Glass in a sliding patio door has to meet the federal safety glazing rules for doors, and in practice that means tempered or laminated glass. Ordinary annealed glass breaks into long, sharp shards and doesn't belong in a door panel."
+      },
+      {
+        "q": "How do I find out what kind of glass my door has?",
+        "a": "Look for a small mark etched or printed in one corner of the glass. It usually says whether the pane is tempered or laminated. Also check whether it's one sheet or two with a spacer between them, and whether the door has an impact label on the frame."
+      },
+      {
+        "q": "Can fog between the panes be fixed without new glass?",
+        "a": "Not for good. The fog means the seal around the insulated unit has failed and damp air is getting in. Cleaning or drying the gap doesn't restore the seal, so the haze comes back. Replacing the sealed glass unit is the lasting fix."
+      },
+      {
+        "q": "Can I upgrade to insulated or low-E glass in my old frame?",
+        "a": "Sometimes. It depends on whether the panel's glass channel has room for a thicker unit and still seals properly. We measure the channel before suggesting it. If the frame can't take it, a new door is the way to get better glass."
+      },
+      {
+        "q": "What if the cracked glass is in an impact door?",
+        "a": "The pane still needs replacing, even though laminated glass stays in the frame after it cracks. The new glass should match the makeup the door was approved with, so the door keeps its storm protection. Ordinary tempered glass is not a substitute for an impact pane."
+      },
+      {
+        "q": "What should I do while I wait for the new glass?",
+        "a": "Cover the opening from the inside with heavy plastic or plywood, wear shoes while you clean up, and keep children and pets away. If the pane is laminated and cracked, leave the pieces in place. The interlayer is holding them."
+      },
+      {
+        "q": "When is glass replacement a waste of money?",
+        "a": "When the panel frame is bent or corroded through at the corners, when the rollers and track are also failing, or when several panels in an old door have failed seals. New glass in a door near the end of its life rarely pays off."
+      }
+    ],
+    "impact-sliding-glass-door-repair": [
+      {
+        "q": "Are hurricane impact sliders repairable, or do they have to be swapped out?",
+        "a": "Yes. Impact doors fail at the same parts as other sliders: rollers, track, latch and seals. Those parts can be replaced or adjusted. The difference is the weight of the panel, which changes which rollers fit and how carefully the panel has to be handled."
+      },
+      {
+        "q": "Why does my hurricane impact door get so hard to slide?",
+        "a": "Laminated impact glass and the heavier frame around it put a lot of weight on two small rollers. When the rollers wear or were never rated for that weight, the panel sinks and drags on the track. Dirt in the sill adds to it."
+      },
+      {
+        "q": "Does a repair void my impact door's product approval?",
+        "a": "Not when matching parts go back in. New rollers, a lock of the same type, weatherstrip and a cleaned track leave the door as it was approved. Swapping in different glass or lighter substitute parts is what can leave a door without the protection it was rated for."
+      },
+      {
+        "q": "How do I know if my sliding door is impact-rated?",
+        "a": "Look for a permanent mark in a corner of the glass and a label on the frame edge or in the sill. Impact glass also looks thicker at the edge. In Miami-Dade and Broward, newer homes with no shutters for a door usually have impact glass."
+      },
+      {
+        "q": "My impact glass is cracked but still in place. Is that safe to leave?",
+        "a": "It keeps the weather out for now, but it won't stand up to a storm the way it was tested to. Don't pull at the broken pieces, since they're stuck to the interlayer. Plan on replacing that pane before hurricane season."
+      },
+      {
+        "q": "What are the cloudy spots at the edge of my impact glass?",
+        "a": "Usually the plastic interlayer separating from the glass, often where moisture has reached the edge over years. It doesn't reverse. Light spotting at the very edge may be cosmetic, but spreading cloudiness is a reason to replace the glass unit."
+      },
+      {
+        "q": "Can I lift an impact panel out of the frame myself?",
+        "a": "We wouldn't. An impact panel is much heavier than a standard one, and it takes at least two people and a clear place to set it down. Dropping or twisting it can bend the track, rack the frame or crack the laminated glass."
+      },
+      {
+        "q": "How do I get an impact slider ready for storm season?",
+        "a": "Slide it end to end, lock it and push on the panel, and pour water into the sill to see that it drains outside. A door that drags or only latches when lifted needs work before June, not after a storm warning."
+      },
+      {
+        "q": "Is it better to repair or replace an old impact slider?",
+        "a": "Repair it when the frame is sound. A new impact door needs a permit, an approved product and time to order. Replacement is the better choice when the frame is badly damaged, several panes are compromised, or corrosion runs through the door."
+      }
+    ],
+    "sliding-window-repair": [
+      {
+        "q": "What makes a horizontal slider window stick?",
+        "a": "Usually a dirty track or worn sash rollers. Vacuum the bottom track and wipe it first. If the sash still drags or scrapes, the small rollers at its bottom corners are probably worn flat or cracked and need replacing."
+      },
+      {
+        "q": "Can the rollers on a sliding window be replaced?",
+        "a": "Yes. Most sliding window sashes have a small roller at each bottom corner that clips or screws in. The sash lifts into the top channel and swings out at the bottom to reach them. The new rollers have to match the old ones by measurement."
+      },
+      {
+        "q": "My sliding window won't lock. What's wrong?",
+        "a": "Often the sash has dropped on worn rollers, so the latch misses its keeper. Raising or replacing the rollers can fix it. If the latch body is cracked, the spring is broken or the lever spins freely, the latch itself needs replacing."
+      },
+      {
+        "q": "Why does water collect on the inside window sill after rain?",
+        "a": "The drain slots in the window track are probably blocked. Rain that gets into the track is meant to run out through weep holes on the outside face. Clear them gently. If water still comes in, the seal around the frame may need a look."
+      },
+      {
+        "q": "What stops a sliding window from rattling in the wind?",
+        "a": "New weatherstrip. The fuzzy pile strips along the sash edges flatten over the years and leave a gap. Replacement strip has to match the groove size, so a piece of the old one is the best guide when ordering."
+      },
+      {
+        "q": "Should I lubricate a sticky sliding window track?",
+        "a": "Clean it first, then use only a light wipe of dry lubricant. Heavy grease feels smooth at first but holds sand and dust, and within weeks the track is stickier than before."
+      },
+      {
+        "q": "Is it safe to screw a sliding window shut for security?",
+        "a": "Not on a bedroom window. In a fire, a bedroom window is often the second way out, so it has to open freely. A working latch, or a removable track stop you can take out quickly, is a better choice."
+      },
+      {
+        "q": "Can foggy glass in a sliding window be replaced?",
+        "a": "Yes. The fog means the seal on the insulated glass has failed. On many sliding windows the glass unit can be replaced in the existing sash, so the window frame doesn't change."
+      },
+      {
+        "q": "When is a sliding window worth replacing?",
+        "a": "When the frame is corroded through, bent out of square, or the sash no longer fits its opening. Otherwise new rollers, a latch and weatherstrip are far cheaper. A replacement in Florida is permit work with an approved product."
+      }
     ]
   }
 }

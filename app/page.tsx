@@ -25,6 +25,9 @@ const CARD_ORDER = [
   "sliding-screen-door-repair",
   "patio-door-repair",
   "sliding-closet-door-repair",
+  "impact-sliding-glass-door-repair",
+  "sliding-glass-door-glass-replacement",
+  "sliding-window-repair",
   "sliding-glass-door-replacement",
 ];
 const cards = CARD_ORDER.map((slug) => services.find((s) => s.slug === slug)).filter((s) => s !== undefined);

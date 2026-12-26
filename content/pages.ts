@@ -165,6 +165,57 @@ export const pages: PageEntry[] = [
     closing: "Send a photo of the bottom corner of the door and the floor track, and we'll tell you whether it's an adjustment, a part, or something you can do yourself.",
   },
   {
+    slug: "sliding-glass-door-glass-replacement",
+    kind: "service",
+    metaTitle: "Sliding Glass Door Glass Replacement: Keep the Frame",
+    description:
+      "Replace a cracked or fogged pane without a new door: what glass has to go back in, what we measure, and when glass alone is the wrong fix.",
+    h1: "Sliding glass door glass replacement",
+    subline:
+      "A cracked or foggy pane doesn't mean a new door. When the frame is sound, the glass can be replaced on its own.",
+    breadcrumb: "Glass replacement",
+    primaryKeyword: "sliding glass door glass replacement",
+    updated: "2026-12-26",
+    ogLabel: "XO",
+    answer: "Sliding glass door glass replacement swaps a cracked, broken or fogged pane while the frame, track and rollers stay. The new glass has to be safety glass, tempered or laminated, made to the exact size because tempered glass can't be trimmed. On an impact door it also has to match the glass the door was approved with.",
+    faqHeading: "Glass replacement questions",
+    closing: "Send a photo of the whole panel and a close-up of the mark in the corner of the glass. That tells us most of what the order needs.",
+  },
+  {
+    slug: "impact-sliding-glass-door-repair",
+    kind: "service",
+    metaTitle: "Impact Sliding Glass Door Repair: Heavy Hurricane Doors",
+    description:
+      "Repairing hurricane impact sliding doors: rollers rated for heavy laminated panels, cracked or cloudy impact glass, and keeping the door's approval intact.",
+    h1: "Impact sliding glass door repair",
+    subline:
+      "Hurricane doors fail at the same parts as any slider, but the weight of laminated glass changes which parts fit and how the work is done.",
+    breadcrumb: "Impact doors",
+    primaryKeyword: "impact sliding glass door repair",
+    updated: "2026-12-26",
+    ogLabel: "OXXO",
+    answer: "Impact sliding glass door repair fixes hurricane-rated sliders that drag, won't latch or have cracked laminated glass. The panels are much heavier than standard ones, so rollers have to match the weight rating as well as the size. Repairs use matching parts, so the door keeps the protection it was approved for.",
+    faqHeading: "Impact door questions",
+    closing: "Tell us what the door is doing and send a photo of the label or the mark in the corner of the glass. We'll tell you what it likely needs.",
+  },
+  {
+    slug: "sliding-window-repair",
+    kind: "service",
+    metaTitle: "Sliding Window Repair: Rollers, Latches, Tracks, Seals",
+    description:
+      "Fix a sliding window that sticks, won't lock, rattles or leaks at the sill. Which part causes each problem and when a window is worth repairing.",
+    h1: "Sliding window repair",
+    subline:
+      "A sliding window fails at the same small parts as a patio door: rollers, latch, track and weatherstrip. The frame is usually fine.",
+    breadcrumb: "Sliding windows",
+    primaryKeyword: "sliding window repair",
+    updated: "2026-12-26",
+    ogLabel: "XOX",
+    answer: "Sliding window repair fixes horizontal windows that stick, scrape, won't lock, rattle or leak. The usual causes are a dirty track, worn sash rollers, a latch that no longer meets its keeper, flattened weatherstrip or blocked weep holes. Each is a part-level repair, and the window frame in the wall stays put.",
+    faqHeading: "Sliding window questions",
+    closing: "Tell us what the window does and send a photo of the bottom corner of the moving sash. That's usually enough to name the part.",
+  },
+  {
     slug: "about",
     kind: "utility",
     metaTitle: `About ${business.brandName} | ${business.region}`,
