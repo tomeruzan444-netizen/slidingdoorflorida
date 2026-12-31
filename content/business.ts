@@ -23,7 +23,7 @@ export type DayHours = { days: string[]; opens: string; closes: string };
  * is live in content/pages.ts: the footer only links a city whose page exists.
  */
 export type ServiceCity = { name: string; page?: string };
-export type ServiceCounty = { county: string; cities: ServiceCity[] };
+export type ServiceCounty = { county: string; page?: string; cities: ServiceCity[] };
 
 export const business = {
   brandName: "Davis Sliding Door Repair",
@@ -71,6 +71,7 @@ export const business = {
   serviceAreas: [
     {
       county: "Miami-Dade County",
+      page: "sliding-glass-door-repair-miami-dade-county",
       cities: [
         { name: "Miami", page: "sliding-glass-door-repair-miami" },
         { name: "Hialeah", page: "sliding-glass-door-repair-hialeah" },
@@ -83,6 +84,7 @@ export const business = {
     },
     {
       county: "Broward County",
+      page: "sliding-glass-door-repair-broward-county",
       cities: [
         { name: "Fort Lauderdale", page: "sliding-glass-door-repair-fort-lauderdale" },
         { name: "Pembroke Pines", page: "sliding-glass-door-repair-pembroke-pines" },
@@ -101,6 +103,7 @@ export const business = {
     },
     {
       county: "Palm Beach County",
+      page: "sliding-glass-door-repair-palm-beach-county",
       cities: [
         { name: "West Palm Beach", page: "sliding-glass-door-repair-west-palm-beach" },
         { name: "Boca Raton", page: "sliding-glass-door-repair-boca-raton" },

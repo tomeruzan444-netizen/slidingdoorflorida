@@ -2,7 +2,7 @@ import Link from "next/link";
 import { business, isPlaceholder, known, telHref } from "@/content/business";
 import type { Faq as FaqItem } from "@/lib/schema";
 
-export function Breadcrumbs({ name }: { name: string }) {
+export function Breadcrumbs({ name, parent }: { name: string; parent?: { name: string; href: string } }) {
   return (
     <nav aria-label="Breadcrumb" className="text-sm">
       <ol className="flex flex-wrap items-center gap-2 text-frame-soft">
@@ -10,6 +10,14 @@ export function Breadcrumbs({ name }: { name: string }) {
           <Link href="/" className="text-teal underline-offset-4 hover:underline">Home</Link>
         </li>
         <li aria-hidden="true" className="text-alu">//</li>
+        {parent && (
+          <>
+            <li>
+              <Link href={parent.href} className="text-teal underline-offset-4 hover:underline">{parent.name}</Link>
+            </li>
+            <li aria-hidden="true" className="text-alu">//</li>
+          </>
+        )}
         <li aria-current="page" className="text-frame">{name}</li>
       </ol>
     </nav>

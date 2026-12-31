@@ -45,7 +45,13 @@ export function checkSchema(): Issue[] {
     }
     const types = nodes.map((n) => n["@type"]);
     if (p.kind === "home" && !types.includes("HomeAndConstructionBusiness")) issues.push({ level: "error", check: "schema", msg: "home: missing LocalBusiness" });
-    if ((p.kind === "service" || p.kind === "city") && !types.includes("Service")) issues.push({ level: "error", check: "schema", msg: `${where}: missing Service` });
+    if ((p.kind === "service" || p.kind === "city" || p.kind === "county") && !types.includes("Service")) issues.push({ level: "error", check: "schema", msg: `${where}: missing Service` });
+    // Every provider @id has to resolve to a node on the same page.
+    const nodeIds = new Set(nodes.map((n) => n["@id"]));
+    for (const n of nodes) {
+      const ref = (n.provider as Node | undefined)?.["@id"];
+      if (ref && !nodeIds.has(ref)) issues.push({ level: "error", check: "schema", msg: `${where}: provider ${ref} is not defined on the page` });
+    }
     if (p.kind !== "home" && !types.includes("BreadcrumbList")) issues.push({ level: "error", check: "schema", msg: `${where}: missing BreadcrumbList` });
   }
   return issues;

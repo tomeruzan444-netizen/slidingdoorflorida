@@ -6,7 +6,7 @@ export const dynamic = "force-static";
 /** Short business summary for LLM tools. Google has said it doesn't use llms.txt; it replaces nothing else. */
 export function GET() {
   const services = pages.filter((p) => p.kind === "home" || p.kind === "service");
-  const cities = pages.filter((p) => p.kind === "city");
+  const cities = pages.filter((p) => p.kind === "county" || p.kind === "city");
   const body = [
     `# ${business.brandName}`,
     "",
@@ -15,7 +15,7 @@ export function GET() {
     "## Services",
     ...services.map((p) => `- [${p.h1}](${siteUrl}${pathFor(p.slug)}): ${p.description}`),
     "",
-    ...(cities.length ? ["## City pages", ...cities.map((p) => `- [${p.h1}](${siteUrl}${pathFor(p.slug)})`), ""] : []),
+    ...(cities.length ? ["## County and city pages", ...cities.map((p) => `- [${p.h1}](${siteUrl}${pathFor(p.slug)})`), ""] : []),
     "## Company",
     ...socialProfiles.map((p) => `- [${p.name}](${p.url})`),
     `- [About](${siteUrl}/about)`,

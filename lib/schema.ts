@@ -1,6 +1,6 @@
 import { business, isPlaceholder, siteUrl } from "../content/business";
-import { pathFor, type PageEntry } from "../content/pages";
-import { serviceBySlug } from "../content/services";
+import { countyPageFor, pathFor, type PageEntry } from "../content/pages";
+import { serviceBySlug, services } from "../content/services";
 
 type Json = Record<string, unknown>;
 export type Faq = { q: string; a: string };
@@ -87,6 +87,34 @@ export function localBusinessSchema(): Json {
         : undefined,
     openingHoursSpecification: hours,
     areaServed: areaServed(),
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Sliding door services",
+      itemListElement: services.map((s) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: s.title, url: `${siteUrl}${pathFor(s.slug)}` },
+      })),
+    },
+    parentOrganization: { "@id": ids.org },
+    sameAs: sameAs(),
+  });
+}
+
+/**
+ * Short form of the same LocalBusiness node for every other page, so the `provider` @id on a
+ * service, county or city page resolves on that page. The full node stays on the homepage.
+ */
+export function localBusinessSummary(): Json {
+  return clean({
+    "@type": "HomeAndConstructionBusiness",
+    "@id": ids.business,
+    name: business.brandName,
+    url: siteUrl,
+    logo: `${siteUrl}/logo.png`,
+    image: `${siteUrl}/opengraph-image`,
+    telephone: business.phoneE164,
+    email: real(business.email),
+    areaServed: { "@type": "State", name: "Florida" },
     parentOrganization: { "@id": ids.org },
     sameAs: sameAs(),
   });
@@ -124,6 +152,22 @@ export function cityServiceSchema(page: PageEntry): Json {
   };
 }
 
+export function countyServiceSchema(page: PageEntry): Json {
+  const name = page.county!.name;
+  const cities = business.serviceAreas.find((c) => c.county === name)?.cities ?? [];
+  const county = { "@type": "AdministrativeArea", name: `${name}, FL` };
+  return {
+    "@type": "Service",
+    "@id": `${siteUrl}${pathFor(page.slug)}#service`,
+    name: page.h1,
+    serviceType: "Sliding glass door repair",
+    description: page.description,
+    url: `${siteUrl}${pathFor(page.slug)}`,
+    provider: { "@id": ids.business },
+    areaServed: [county, ...cities.map((c) => ({ "@type": "City", name: `${c.name}, FL`, containedInPlace: county }))],
+  };
+}
+
 export function homeServiceSchema(page: PageEntry): Json {
   return {
     "@type": "Service",
@@ -138,12 +182,15 @@ export function homeServiceSchema(page: PageEntry): Json {
 }
 
 export function breadcrumbSchema(page: PageEntry): Json {
+  const county = countyPageFor(page);
+  const trail = [
+    { name: "Home", item: `${siteUrl}/` },
+    ...(county ? [{ name: county.breadcrumb, item: `${siteUrl}${pathFor(county.slug)}` }] : []),
+    { name: page.breadcrumb, item: `${siteUrl}${pathFor(page.slug)}` },
+  ];
   return {
     "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
-      { "@type": "ListItem", position: 2, name: page.breadcrumb, item: `${siteUrl}${pathFor(page.slug)}` },
-    ],
+    itemListElement: trail.map((x, i) => ({ "@type": "ListItem", position: i + 1, ...x })),
   };
 }
 
@@ -177,6 +224,8 @@ export function graphFor(page: PageEntry, faqs: Faq[]): Json {
   if (page.kind === "home") graph.push(localBusinessSchema(), homeServiceSchema(page));
   if (page.kind === "service") graph.push(serviceSchema(page));
   if (page.kind === "city" && page.city) graph.push(cityServiceSchema(page));
+  if (page.kind === "county" && page.county) graph.push(countyServiceSchema(page));
+  if (page.kind !== "home" && (page.kind !== "utility" || page.slug === "about" || page.slug === "contact")) graph.push(localBusinessSummary());
   if (page.kind !== "home") graph.push(breadcrumbSchema(page));
   if (faqs.length) graph.push(faqSchema(faqs));
   return { "@context": "https://schema.org", "@graph": graph };

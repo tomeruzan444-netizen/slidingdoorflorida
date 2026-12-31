@@ -91,7 +91,9 @@ export function Footer() {
           <div className="mt-3 space-y-4">
             {business.serviceAreas.map((c) => (
               <div key={c.county}>
-                <p className="font-bold text-white">{c.county}</p>
+                <p className="font-bold text-white">
+                  {cityHref(c) ? <Link href={cityHref(c)!} className="text-white no-underline hover:underline">{c.county}</Link> : c.county}
+                </p>
                 <ul className="mt-1 text-[0.95rem] leading-relaxed text-alu-light">
                   {c.cities.map((city) => {
                     const href = cityHref(city);

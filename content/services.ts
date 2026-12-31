@@ -25,7 +25,7 @@ export const services: Service[] = [
     title: "Sliding glass door replacement",
     shortTitle: "Door replacement",
     serviceType: "Sliding glass door replacement",
-    menuBlurb: "New doors, impact-rated options, permits handled",
+    menuBlurb: "New doors, impact-rated options, Florida permit rules",
     topics: ["replacement", "impact", "glass", "frame", "energy", "permits"],
     related: [
       { slug: "sliding-door-track-repair", reason: "Track repair, when the frame is sound but the rail is worn" },
@@ -51,7 +51,7 @@ export const services: Service[] = [
   },
   {
     slug: "sliding-door-roller-replacement",
-    title: "Sliding door roller replacement",
+    title: "Sliding glass door roller replacement",
     shortTitle: "Roller replacement",
     serviceType: "Sliding door roller replacement",
     menuBlurb: "For doors that drag, grind or need two hands",

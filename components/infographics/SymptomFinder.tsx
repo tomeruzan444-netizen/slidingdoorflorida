@@ -52,8 +52,8 @@ const SYMPTOMS = [
     cause: "The seal around the insulated glass unit has failed and the drying agent inside is saturated.",
     check: "Wipe both faces. If the haze stays, it's inside the unit and cleaning won't touch it.",
     fix: "Replace the glass unit or the panel. Check the door's glass warranty first.",
-    href: "/sliding-glass-door-replacement",
-    link: "Glass and door replacement options",
+    href: "/sliding-glass-door-glass-replacement",
+    link: "Fogged glass replacement",
   },
   {
     code: "06",
@@ -62,8 +62,8 @@ const SYMPTOMS = [
     cause: "Impact, a frame twisting as the house settles, or a panel slammed into the jamb.",
     check: "Keep kids and pets away from it. Tape is a stopgap for a day or two, nothing more.",
     fix: "A new safety-glass pane made to size. Tempered glass can't be cut down to fit.",
-    href: "/sliding-glass-door-replacement",
-    link: "Safety glass and replacement",
+    href: "/sliding-glass-door-glass-replacement",
+    link: "Safety glass replacement",
   },
 ];
 

@@ -12,7 +12,7 @@ export function ServiceAreas() {
     <div className="!mt-5 grid items-start gap-4 sm:grid-cols-3">
       {business.serviceAreas.map((c) => (
         <div key={c.county} className="rounded-lg border border-alu bg-white p-4">
-          <p className="config-label">{c.county.toUpperCase()}</p>
+          <p className="config-label">{cityHref(c) ? <Link href={cityHref(c)!}>{c.county.toUpperCase()}</Link> : c.county.toUpperCase()}</p>
           <ul className="!mt-2 !pl-0">
             {c.cities.map((city) => {
               const href = cityHref(city);

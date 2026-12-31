@@ -1,4 +1,4 @@
-import type { PageEntry } from "@/content/pages";
+import { countyPageFor, pathFor, type PageEntry } from "@/content/pages";
 import { faqsFor } from "@/lib/faqs";
 import { graphFor } from "@/lib/schema";
 import { Breadcrumbs, CtaBand, Faq, JsonLd, ReviewLine, TrustStrip } from "./Bits";
@@ -16,15 +16,16 @@ type Props = {
 /** Layout for every page except the homepage: hero, answer block, body + sidebar, FAQ, closing CTA. */
 export function PageShell({ page, children, faqHeading, closing }: Props) {
   const faqs = faqsFor(page.slug);
-  const isService = page.kind === "service" || page.kind === "city";
+  const isService = page.kind === "service" || page.kind === "city" || page.kind === "county";
   const isContact = page.slug === "contact";
   const showRelated = isService || page.slug === "about" || page.slug === "contact";
+  const county = countyPageFor(page);
   return (
     <>
       <JsonLd data={graphFor(page, faqs)} />
       <div className="border-b border-alu/70 bg-gradient-to-b from-sea-soft to-sand">
         <div className="mx-auto max-w-6xl px-4 pb-10 pt-6 sm:px-6">
-          <Breadcrumbs name={page.breadcrumb} />
+          <Breadcrumbs name={page.breadcrumb} parent={county && { name: county.breadcrumb, href: pathFor(county.slug) }} />
           {page.ogLabel && <p className="config-label mt-8">{page.ogLabel}</p>}
           <h1 className="mt-3 max-w-3xl text-[clamp(2rem,1.4rem+2.6vw,3.25rem)] font-bold">{page.h1}</h1>
           {/* Owner rule (2026-11-28): the quote form comes directly after the H1 on every page. */}

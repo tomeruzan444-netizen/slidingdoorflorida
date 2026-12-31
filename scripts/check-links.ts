@@ -43,13 +43,20 @@ export function checkLinks(): Issue[] {
     }
     if (!from.has("/")) issues.push({ level: "error", check: "links", msg: `${path} is not linked from the homepage body` });
   }
-  // City pages: 2-4 contextual links out, and at least 2 contextual links in (a neighboring city and a service page).
+  // City pages: 2-7 contextual links out (contact, services and neighbors), and at least 2 contextual links in (a neighboring city and a service page).
   for (const p of allPages.filter((p) => p.kind === "city")) {
     const path = pathFor(p.slug);
     const out = new Set(contextualLinks(readMdx(p.slug)).filter((l) => l !== path));
-    if (out.size < 2 || out.size > 4) issues.push({ level: "error", check: "links", msg: `${path} has ${out.size} contextual internal links (need 2-4)` });
+    if (out.size < 2 || out.size > 7) issues.push({ level: "error", check: "links", msg: `${path} has ${out.size} contextual internal links (need 2-7)` });
     const from = inbound.get(path) ?? new Set();
     if (from.size < 2) issues.push({ level: "error", check: "links", msg: `orphan: ${path} has ${from.size} contextual inbound link(s) (need 2)` });
+  }
+  // County hubs: link to every city page in the county.
+  for (const p of allPages.filter((p) => p.kind === "county")) {
+    const out = new Set(contextualLinks(readMdx(p.slug)));
+    for (const c of allPages.filter((c) => c.kind === "city" && c.city?.county === p.county?.name)) {
+      if (!out.has(pathFor(c.slug))) issues.push({ level: "error", check: "links", msg: `${pathFor(p.slug)} doesn't link to ${pathFor(c.slug)}` });
+    }
   }
   return issues;
 }

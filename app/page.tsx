@@ -222,8 +222,8 @@ export default function Home() {
             </h2>
             <p className="mt-4 text-lg text-frame-soft">
               We&apos;re a team of {business.teamSize} sliding door technicians, working in crews across Florida. Our founder, {business.founderName}, spent years
-              on roller swaps, track repairs, lock adjustments and full restorations before starting {business.brandName}, and that&apos;s still all we do:
-              sliding doors.
+              on roller swaps, track repairs, lock adjustments and full restorations before starting {business.brandName}, and that&apos;s still the core of
+              what we do.
             </p>
             <Link href="/about" className="mt-5 inline-flex items-center gap-2 font-bold text-teal no-underline hover:underline">
               Meet the team behind the work <ArrowIcon className="h-4 w-4" />

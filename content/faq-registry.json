@@ -23,7 +23,7 @@
       },
       {
         "q": "Does salt air damage sliding glass doors?",
-        "a": "Yes. Salt holds moisture against metal rollers, screws and aluminum tracks, which speeds up corrosion. Near the coast, plan to clean and inspect doors every three months instead of every six."
+        "a": "Yes. Salt holds moisture against metal rollers, screws and aluminum tracks, which speeds up corrosion. Near the coast, clean the track monthly and inspect the whole door every three months. Inland, every six months is usually enough."
       },
       {
         "q": "What should I check on my sliding doors before hurricane season?",
@@ -107,7 +107,7 @@
       },
       {
         "q": "How do I know what size track cap I need?",
-        "a": "Measure the height and width of the raised rail your rollers ride on, in sixteenths of an inch. Compare that with the opening on the cap's package drawing. Prime-Line's stainless cap drawing, for example, shows a profile of 1/4 by 3/16 inch."
+        "a": "Measure the height and width of the raised rail your rollers ride on, in sixteenths of an inch. Compare that with the opening on the cap's package drawing. One common stainless cap, for example, has a profile of 1/4 by 3/16 inch."
       },
       {
         "q": "How do I get sand out of a sliding door track?",
@@ -215,7 +215,7 @@
       },
       {
         "q": "Will no-see-um screen keep out no-see-ums completely?",
-        "a": "Not completely. A 20 by 20 mesh stops far more than standard screen, but a University of Arizona extension sheet suggests 30 by 30 mesh where possible for biting midges. Expect fewer bites, not none."
+        "a": "Not completely. A 20 by 20 mesh stops far more than standard screen, but the smallest biting midges can still get through. Go to 30 by 30 mesh where you can. Expect fewer bites, not none."
       },
       {
         "q": "What's the difference between 18x16 and 18x14 screen?",
@@ -269,7 +269,7 @@
       },
       {
         "q": "Why are the edges of my mirror closet door turning black?",
-        "a": "That's desilvering, where moisture gets behind the mirror's coating. It can't be cleaned or adjusted away. Renin's warranty excludes black edges on doors installed within five miles of salt water, a distance that covers a lot of Florida homes."
+        "a": "That's desilvering, where moisture gets behind the mirror's coating. It can't be cleaned or adjusted away. Check the door's warranty before you count on it, since some exclude black edges on doors installed within five miles of salt water."
       },
       {
         "q": "Can a closet door bottom track go on top of carpet?",
@@ -288,6 +288,10 @@
       {
         "q": "Do I need a permit to replace a sliding glass door in Florida?",
         "a": "Yes. The Florida Building Code requires a permit for replacing an exterior door, and door replacement isn't on its list of exempt work. Many counties offer a simpler replacement permit, but they still require product approval and an inspection."
+      },
+      {
+        "q": "Does Florida's exemption for jobs under $7,500 cover a new slider?",
+        "a": "Don't assume it does. The exemption is for single-family homes, it leaves out structural work and flood hazard areas, and it has to be requested in writing. Some cities treat any exterior door replacement as structural, so ask your building department first."
       },
       {
         "q": "What is Florida Product Approval for doors?",
@@ -391,7 +395,7 @@
       },
       {
         "q": "How often should I clean the track on a slider facing Biscayne Bay?",
-        "a": "Monthly is a sensible schedule. Plan on hardware maintenance at least twice a year and monthly in coastal areas. Vacuum the sill, brush out the weep holes and check the rollers for rust or orange streaks along the track."
+        "a": "Once a month, with a closer look at the rollers and latch every three months. Vacuum the sill, brush out the weep holes and check the rollers for rust or orange streaks along the track."
       },
       {
         "q": "Should I tell building management before a sliding door repair?",
@@ -514,8 +518,8 @@
         "a": "Only if salt water reaches the door. The city says its highest tides typically come in September, October and November, and low streets and yards can flood. If tide water got onto your patio, rinse the track with fresh water that week so salt doesn't sit under the rollers."
       },
       {
-        "q": "Can a Fort Lauderdale condo owner skip the door permit under the new HB 803 exemption?",
-        "a": "No. The city's HB 803 guide lists condominium, multifamily and apartment properties as not exempt, along with window replacements and properties in a flood hazard area. The exemption took effect July 1, 2026 and needs written approval even where it applies."
+        "q": "Can a Fort Lauderdale condo owner skip the door permit under Florida's new exemption for small jobs?",
+        "a": "No. The city's guide to the exemption lists condominium, multifamily and apartment properties as not exempt, along with window replacements and properties in a flood hazard area. The exemption took effect July 1, 2026 and needs written approval even where it applies."
       },
       {
         "q": "Why do the rollers on my canal-front slider rust when the door never gets rained on?",
@@ -625,7 +629,7 @@
       },
       {
         "q": "Does a door replacement in Pompano Beach qualify for the under-$7,500 permit exemption?",
-        "a": "No. The city's notice on House Bill 803 says installing or replacing exterior windows and doors is structural work, so it always needs a standard building permit, whatever the price."
+        "a": "No. The city's notice on the exemption says installing or replacing exterior windows and doors is structural work, so it always needs a standard building permit, whatever the price."
       },
       {
         "q": "What does an oceanfront condo need for a new slider permit in Pompano Beach?",
@@ -809,7 +813,7 @@
       },
       {
         "q": "My Weston house was built in the 1990s. Is the slider original?",
-        "a": "It may be. About half of Weston's homes were built in the 1990s, so an original door is now 27 to 36 years old. Look for a date or maker's mark etched in a glass corner and a label on the frame edge."
+        "a": "It may be. About half of Weston's homes were built in the 1990s, so an original door is around 30 years old. Look for a date or maker's mark etched in a glass corner and a label on the frame edge."
       },
       {
         "q": "Can a sagging sliding door keep a pool door alarm from working?",
@@ -1060,6 +1064,60 @@
       {
         "q": "When is a sliding window worth replacing?",
         "a": "When the frame is corroded through, bent out of square, or the sash no longer fits its opening. Otherwise new rollers, a latch and weatherstrip are far cheaper. A replacement in Florida is permit work with an approved product."
+      }
+    ],
+    "sliding-glass-door-repair-miami-dade-county": [
+      {
+        "q": "Is every part of Miami-Dade in the High-Velocity Hurricane Zone?",
+        "a": "Yes, the whole county is, inland cities included. A replacement door in Homestead or Hialeah needs the same kind of approval as one in Miami Beach. Repairs that keep the existing door, such as rollers or a latch, don't bring that rule into play."
+      },
+      {
+        "q": "How do I know if my Miami-Dade house is in a city or in the unincorporated county?",
+        "a": "Look at your property tax bill or ask the county, not your mailing address. A ZIP code can carry a city's name while the house sits outside its limits. It matters when you replace a door, because it decides which office issues the permit."
+      },
+      {
+        "q": "What wears out sliding doors fastest in Miami-Dade?",
+        "a": "On the bay and the beach, salt. It seizes roller bearings and pits the track. Inland, the usual causes are heat, sun on plastic parts, and dust or construction grit packed in the sill. The parts that fail are the same, only the speed changes."
+      },
+      {
+        "q": "Do you work on condo sliders and on houses in Miami-Dade?",
+        "a": "Yes, both. On a condo balcony we ask for the floor and any building rules before the visit. On a house we ask roughly when it was built, because that tells us whether we're likely to be hunting for discontinued parts."
+      }
+    ],
+    "sliding-glass-door-repair-broward-county": [
+      {
+        "q": "Which Broward cities do you cover for slider repairs?",
+        "a": "Fort Lauderdale, Hollywood, Pembroke Pines, Miramar, Coral Springs, Pompano Beach, Davie, Plantation, Sunrise, Deerfield Beach, Weston, Lauderhill and Tamarac each have their own page. Crews go to other parts of Broward too, so call if your city isn't named."
+      },
+      {
+        "q": "Does western Broward still count as hurricane zone for a new door?",
+        "a": "Yes. The High-Velocity Hurricane Zone covers all of Broward, so a new door in Weston or Coral Springs is held to the same kind of approval as one on Fort Lauderdale beach. Being miles from the ocean helps your rollers, not your paperwork."
+      },
+      {
+        "q": "Who do I call about a door permit in Broward, the county or my city?",
+        "a": "Start with your city's building department, since that's who issues the permit in the cities we list. They use a shared county form for windows and doors, but the extra documents, fees and submission methods differ from one city to the next."
+      },
+      {
+        "q": "Are stainless rollers necessary everywhere in Broward?",
+        "a": "No. They earn their higher price on the ocean, the Intracoastal and salty canals. In places like Davie or Tamarac, a good nylon or steel roller rated for the panel is usually fine. Fit matters more than material in every case."
+      }
+    ],
+    "sliding-glass-door-repair-palm-beach-county": [
+      {
+        "q": "Is Palm Beach County in the High-Velocity Hurricane Zone?",
+        "a": "No. That zone is Broward and Miami-Dade only. Palm Beach County is in the wind-borne debris region, so a new glass door still needs impact glass or approved shutters, along with a Florida product approval rated for the wind loads at the address."
+      },
+      {
+        "q": "Can I use a door approved for Broward at my Palm Beach County house?",
+        "a": "Often, but check the approval itself. A product approved for the hurricane zone may also be approved outside it, and it still has to meet the wind pressure at your opening. Your building department looks at the approval number and its limits, not at the county it was meant for."
+      },
+      {
+        "q": "What should I do about my sliders before I leave Palm Beach County for the summer?",
+        "a": "Vacuum and rinse the tracks, wipe them dry, clear the drain slots, lock every door, and ask someone to slide each one monthly. A roller that moves now and then is far less likely to rust in place over the rainy season."
+      },
+      {
+        "q": "Do homes west of the coast here have the same slider problems?",
+        "a": "Mostly the same parts, for different reasons. Near the ocean, salt corrodes rollers and screws. In inland places such as Wellington, it's months of standing still, humidity and dust. We check the track and the rollers first either way."
       }
     ]
   }
