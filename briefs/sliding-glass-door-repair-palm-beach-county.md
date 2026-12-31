@@ -14,7 +14,7 @@ Complaint-first list (draft, haze, multi-panel, seized after months away, histor
 table: Palm Beach County versus Broward and Miami-Dade rules
 
 ## H2s
-- What we're asked about most in each city
+- Start with what the door is doing
 - Outside the hurricane zone, inside the storm rules
 - Seasonal houses need a different routine
 

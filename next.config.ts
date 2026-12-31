@@ -7,8 +7,8 @@ const nextConfig: NextConfig = {
   // Trailing-slash URLs get a 301 in proxy.ts (Next's built-in redirect is a 308).
   skipTrailingSlashRedirect: true,
   poweredByHeader: false,
-  // Inline the (small) Tailwind CSS into the HTML so first paint doesn't wait on a stylesheet request.
-  experimental: { inlineCss: true },
+  // experimental.inlineCss is off on purpose: it repeats the CSS in the RSC payload of every page
+  // (HTML 74 KB vs 45 KB gzipped) and tripled mobile Total Blocking Time in Lighthouse (2026-12-31).
   images: { formats: ["image/avif", "image/webp"] },
   async headers() {
     return [

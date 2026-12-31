@@ -675,7 +675,7 @@ export const pages: PageEntry[] = [
     metaTitle: "Sliding Glass Door Repair Palm Beach County, FL | Davis",
     description: "Slider stiff, drafty or fogged? Sliding glass door repair in Palm Beach County, from Boca Raton to Jupiter. Call or send a photo of the door.",
     h1: "Sliding glass door repair in Palm Beach County",
-    subline: "Seals, fogged glass, seasonal homes and big multi-panel doors come up here more than elsewhere, and new doors follow different rules than in Broward.",
+    subline: "Worn seals, fogged glass, houses shut for the season and wide multi-panel doors: find your problem below, then see how the rules for a new door differ from Broward.",
     answer: "Sliding glass door repair in Palm Beach County covers worn rollers and tracks, tired seals, fogged glass and doors that seize in homes closed for the summer. The county is outside the High-Velocity Hurricane Zone, but it's still in the wind-borne debris region, so a replacement door needs impact glass or approved shutters.",
     breadcrumb: "Palm Beach County",
     primaryKeyword: "sliding glass door repair palm beach county",
